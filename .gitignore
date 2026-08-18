@@ -1,0 +1,7 @@
+node_modules/
+.env
+uploads/
+chromadb_data/
+test-pinecone.js
+test-db.js
+*.log
